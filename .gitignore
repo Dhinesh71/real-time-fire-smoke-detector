@@ -1,0 +1,49 @@
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+
+# ── Frontend build ────────────────────────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+
+# ── Backend runtime ───────────────────────────────────────────────────────────
+backend/uploads/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+.venv/
+.tmp/
+.python312/
+.python312.nupkg
+.python312.zip
+setup-python-error.log
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+
+# ── Edge-AI runtime artefacts ─────────────────────────────────────────────────
+edge-ai/fire_*.jpg
+edge-ai/alert_*.jpg
+edge-ai/detection_logs.db
+edge-ai/*.db
+
+# ── Model weights (large binary — store with Git LFS or share separately) ─────
+edge-ai/*.pt
+edge-ai/*.onnx
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.user
